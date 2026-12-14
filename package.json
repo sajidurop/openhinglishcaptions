@@ -1,0 +1,18 @@
+{
+  "name": "openhinglishcaptions",
+  "version": "1.0.0",
+  "description": "OpenHinglishCaptions: Turn Hinglish text into timed, readable reel captions with SRT export. In simple words: paste your Hinglish script and download a timed .srt caption file for your reel. Free open-source tool + 30-day plan ebook: growinsta.alltoolfree.site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "author": "Sajidur",
+  "homepage": "https://growinsta.alltoolfree.site",
+  "keywords": [
+    "hinglish captions",
+    "srt generator",
+    "reel subtitles",
+    "caption maker"
+  ]
+}
